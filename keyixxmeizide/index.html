@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>可以xx妹子的模拟游戏_恋爱养成互动体验_虚拟陪伴模拟游戏推荐</title>
+<meta name="description" content="可以xx妹子的模拟游戏，专注恋爱养成与虚拟陪伴互动体验，提供角色剧情、好感度养成、多结局选择与生活方式模拟玩法，打造轻松治愈的沉浸式互动游戏体验。">
+<meta name="keywords" content="可以xx妹子的模拟游戏,恋爱养成,虚拟陪伴,互动模拟游戏,好感度养成,多结局剧情">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="可以xx妹子的模拟游戏_恋爱养成互动体验_虚拟陪伴模拟游戏推荐">
+<meta property="og:description" content="恋爱养成与虚拟陪伴互动体验，角色剧情、好感度养成、多结局选择，轻松治愈的沉浸式模拟游戏。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6e6a;
+  --brand-2:#3f8f88;
+  --brand-soft:#e6f2f0;
+  --accent:#d98a5f;
+  --accent-soft:#fbeee6;
+  --ink:#1f2a2b;
+  --ink-2:#41514f;
+  --muted:#6c7b79;
+  --line:#d7e3e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,42,43,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+section{padding:64px 0}
+.section-alt{background:#eef6f4}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  color:var(--brand-2);background:var(--brand-soft);
+  padding:4px 12px;border-radius:999px;margin-bottom:14px;font-weight:600;
+}
+.lead{color:var(--ink-2);font-size:1.05rem;max-width:70ch}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:12px 0;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.02em;display:flex;align-items:center;gap:8px;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main-nav ul{
+  list-style:none;display:flex;gap:6px;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main-nav a{
+  display:block;padding:8px 12px;border-radius:10px;
+  color:var(--ink-2);font-size:.93rem;font-weight:500;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-soft);color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.searchbox{
+  display:flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:6px 12px;
+}
+.searchbox input{
+  border:none;outline:none;font:inherit;font-size:.9rem;width:130px;color:var(--ink);background:transparent;
+}
+.searchbox button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:4px 12px;font-size:.85rem;cursor:pointer;font:inherit;
+}
+.searchbox button:hover{background:var(--brand-2)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  font:inherit;padding:8px 12px;cursor:pointer;color:var(--ink);
+}
+@media (max-width:860px){
+  .menu-toggle{display:inline-block}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 20px 18px;box-shadow:var(--shadow);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px}
+  .searchbox input{width:96px}
+}
+
+/* hero */
+.hero{
+  padding:72px 0 56px;
+  background:
+    radial-gradient(1200px 400px at 85% -10%, #d6ece8 0%, transparent 70%),
+    radial-gradient(800px 300px at 0% 10%, #fbeee6 0%, transparent 65%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1 span{color:var(--brand-2)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:12px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font:inherit;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid var(--line);
+}
+.hero-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero-card .cap{padding:14px 18px;font-size:.9rem;color:var(--muted)}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:26px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:48px 0 40px}
+}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(31,42,43,.05);
+  transition:transform .25s, box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:18px 20px;flex:1;display:flex;flex-direction:column}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.94rem;flex:1}
+.tag{
+  display:inline-block;font-size:.75rem;padding:2px 10px;border-radius:999px;
+  background:var(--accent-soft);color:#a76240;margin:0 6px 6px 0;
+}
+.tag.b{background:var(--brand-soft);color:var(--brand)}
+.meta{font-size:.8rem;color:var(--muted);margin-top:8px}
+
+/* filter pills */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 26px}
+.pill{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 18px;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem;transition:.2s;
+}
+.pill:hover{border-color:var(--brand-2);color:var(--brand)}
+.pill.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{display:none;color:var(--muted);padding:14px;border:1px dashed var(--line);border-radius:12px}
+
+/* timeline */
+.timeline{position:relative;margin:8px 0 0;padding-left:22px;border-left:2px solid var(--line)}
+.timeline .item{position:relative;padding:0 0 26px 18px}
+.timeline .item::before{
+  content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--bg);
+}
+.timeline h3{margin-bottom:.25em}
+.timeline .meta{margin:0}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;
+  padding:16px 20px;display:flex;justify-content:space-between;gap:12px;
+  cursor:pointer;font-weight:600;color:var(--ink);
+}
+.faq-q .plus{color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 20px 18px;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* creators / list */
+.person{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.person img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.person h3{margin-bottom:.2em;font-size:1.05rem}
+.person p{font-size:.92rem;color:var(--ink-2);margin-bottom:.4em}
+
+/* engagement bar */
+.engage{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.engage button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;
+  font:inherit;font-size:.9rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.engage button:hover{border-color:var(--brand-2);color:var(--brand)}
+.engage button.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:10px 20px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back top */
+.totop{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;z-index:90;
+}
+.totop.show{display:block}
+.totop:hover{background:var(--brand-2)}
+
+/* footer */
+footer.site{background:#e3efed;border-top:1px solid var(--line);padding:48px 0 24px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer.site h3{font-size:1rem;color:var(--brand)}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:8px;font-size:.9rem;color:var(--ink-2)}
+footer.site a{color:var(--ink-2)}
+footer.site a:hover{color:var(--brand)}
+.copy{text-align:center;font-size:.82rem;color:var(--muted);margin-top:32px;padding-top:18px;border-top:1px solid var(--line)}
+.copy p{margin:.3em 0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>可以xx妹子的模拟游戏</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于体验</a></li>
+        <li><a href="#play">玩法核心</a></li>
+        <li><a href="#games">作品推荐</a></li>
+        <li><a href="#story">剧情档案</a></li>
+        <li><a href="#creator">创作者</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="searchbox">
+        <input id="searchInput" type="search" placeholder="搜索作品或玩法" aria-label="搜索作品或玩法">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">恋爱养成 · 虚拟陪伴 · 互动叙事</span>
+        <h1 id="hero-title">可以xx妹子的模拟游戏，<span>把一段心动写进日常</span></h1>
+        <p class="lead">在以“可以xx妹子的模拟游戏”为核心的互动体验里，玩家从一次偶然的搭话开始，通过对话选择、日常约会与情绪回应，一点点拉近与角色的距离。这里没有硬性的闯关压力，只有被认真对待的每一次交流，以及由此慢慢生长出来的好感度与专属剧情。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#games">看看有哪些作品</a>
+          <a class="btn btn-ghost" href="#play">了解玩法核心</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b><span>条主线情感路线</span></div>
+          <div><b>40+</b><span>个日常互动事件</span></div>
+          <div><b>12</b><span>种结局走向</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=900&q=70" alt="可以xx妹子的模拟游戏中的日常约会场景，黄昏街道与角色并肩而行" loading="lazy">
+        <figcaption class="cap">一次普通的放学散步，也会因为对话选择而变成关系转折点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <span class="eyebrow">关于体验</span>
+      <h2 id="about-title">可以xx妹子的模拟游戏，是一种被认真回应的陪伴</h2>
+      <p class="lead">“可以xx妹子的模拟游戏”并不以刺激的对抗为核心，它更像一本能翻页的日常。玩家在通勤、午休、睡前这些碎片时间里打开界面，读一段对话、做一个选择，然后看见角色因你的回应而改变语气、表情与后续安排。系统会把每一次互动记录进好感度曲线，让关系的推进有迹可循。</p>
+      <div class="grid-3" style="margin-top:28px">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522262590532-f5a8f8b8a8dd?auto=format&fit=crop&w=700&q=70" alt="模拟游戏中角色好感度对话选择界面示意" loading="lazy">
+          <div class="body">
+            <h3>对话即养成</h3>
+            <p>每一次回答都会被角色记住。温和的回应会解锁更放松的语气，直率的表达则可能触发意外的小冲突，而这些冲突本身也会成为关系升温的契机。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="模拟游戏中的生活节奏与日程安排示意桌面" loading="lazy">
+          <div class="body">
+            <h3>生活节奏同步</h3>
+            <p>角色拥有自己的日程：上课、兼职、练琴或照顾家人。玩家需要主动找到合适的时机说话，过早或过晚都可能得到不同的回复，这让互动更接近真实生活。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="模拟游戏多结局剧情分支与角色成长示意" loading="lazy">
+          <div class="body">
+            <h3>多结局叙事</h3>
+            <p>同一条路线会因为关键节点的选择走向不同结局。它不评判对错，只是如实呈现：你给过什么样的回应，就会得到什么样的故事收束。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAY -->
+  <section id="play" class="section-alt" aria-labelledby="play-title">
+    <div class="wrap">
+      <span class="eyebrow">玩法核心</span>
+      <h2 id="play-title">四个环节，撑起完整的养成循环</h2>
+      <p class="lead">在可以xx妹子的模拟游戏中，玩法并不复杂，却足够耐读。它把养成拆成可感知的小步骤，让玩家在每一次点击里都能确认关系的变化。</p>
+      <div class="grid-2" style="margin-top:28px">
+        <article class="card">
+          <div class="body">
+            <h3>① 场景对话</h3>
+            <p>从教室走廊、便利店门口到雨天屋檐下，场景决定了话题的边界。同一句话放在不同场景里，角色的反应完全不同，这让重玩时依然有新鲜感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>② 好感度积累</h3>
+            <p>好感度不是单一数值，而是拆成信任、亲近与默契三条支线。只提高亲近可能显得黏人，而忽视信任则会让关键剧情难以推进。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>③ 日常事件解锁</h3>
+            <p>当某项关系数值达到阈值，会触发限定事件：一起挑礼物、帮忙准备演讲、在深夜接到一通电话。事件结束后会留下可回看的纪念片段。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>④ 分支收束</h3>
+            <p>每章结束有一次安静的复盘，系统会告诉你哪些回应被记住了。选择留在身边、保持距离或各自奔赴，都能得到完整而有分量的收尾。</p>
+          </div>
+        </article>
+      </div>
+      <div class="filters" style="margin-top:32px" id="playFilters" role="group" aria-label="玩法标签筛选">
+        <button class="pill active" data-f="all" type="button">全部环节</button>
+        <button class="pill" data-f="talk" type="button">对话</button>
+        <button class="pill" data-f="trust" type="button">信任</button>
+        <button class="pill" data-f="event" type="button">事件</button>
+        <button class="pill" data-f="end" type="button">结局</button>
+      </div>
+      <p class="empty-tip" id="playEmpty">当前标签下暂无更多玩法说明，试试切换到“全部环节”。</p>
+    </div>
+  </section>
+
+  <!-- GAMES -->
+  <section id="games" aria-labelledby="games-title">
+    <div class="wrap">
+      <span class="eyebrow">作品推荐</span>
+      <h2 id="games-title">值得一试的模拟游戏作品</h2>
+      <p class="lead">以下作品都可以在最上方搜索框中检索。它们共享“可以xx妹子的模拟游戏”这一类型内核：以关系推进为主轴，以日常交流为素材，以真实回应为乐趣。</p>
+      <div class="filters" id="gameFilters" role="group" aria-label="作品类型筛选">
+        <button class="pill active" data-g="all" type="button">全部</button>
+        <button class="pill" data-g="school" type="button">校园日常</button>
+        <button class="pill" data-g="city" type="button">都市生活</button>
+        <button class="pill" data-g="summer" type="button">夏日限定</button>
+      </div>
+      <div class="grid-3" id="gameList">
+        <article class="card" data-type="school" data-name="雨落教室的十七句对白">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="校园日常题材模拟游戏，教室窗边雨天对话场景" loading="lazy">
+          <div class="body">
+            <h3>雨落教室的十七句对白</h3>
+            <p>把镜头放在一间普通教室里，用十七次关键对话决定两个人的关系走向。角色会在意你说过的话是否算数，也会记得你迟到过几次。</p>
+            <div><span class="tag b">校园日常</span><span class="tag">克制叙事</span></div>
+            <div class="meta">推荐理由：适合喜欢慢节奏、重视文字质感的玩家。</div>
+          </div>
+        </article>
+        <article class="card" data-type="city" data-name="地铁末班的那盏灯">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="都市生活题材模拟游戏，夜晚地铁站与城市灯光场景" loading="lazy">
+          <div class="body">
+            <h3>地铁末班的那盏灯</h3>
+            <p>以加班后的通勤为主线，角色与你在同一班末班车上偶遇。对话不多，但每一次沉默都被正确计数，关系的变化体现在语气与站距之间。</p>
+            <div><span class="tag b">都市生活</span><span class="tag">通勤叙事</span></div>
+            <div class="meta">推荐理由：适合通勤碎片时间，单次游玩约十五分钟。</div>
+          </div>
+        </article>
+        <article class="card" data-type="summer" data-name="海风停在下午四点">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="夏日限定题材模拟游戏，海边下午的阳光与沙滩场景" loading="lazy">
+          <div class="body">
+            <h3>海风停在下午四点</h3>
+            <p>限定一个夏天的时间，每天只能在固定时段见一面。正因为会结束，每一次见面都被反复掂量，玩家会自然学会说重要的话。</p>
+            <div><span class="tag b">夏日限定</span><span class="tag">时间压力</span></div>
+            <div class="meta">推荐理由：节奏紧凑，情绪浓度高，适合一次玩完。</div>
+          </div>
+        </article>
+        <article class="card" data-type="school" data-name="图书馆借阅的第三种心事">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=70" alt="校园图书馆场景，模拟游戏角色在书架间交谈" loading="lazy">
+          <div class="body">
+            <h3>图书馆借阅的第三种心事</h3>
+            <p>用借书卡串起关系，每一次借还都是一次联系的理由。角色会依据你归还的日期调整态度，让细枝末节的小事成为重要线索。</p>
+            <div><span class="tag b">校园日常</span><span class="tag">细节驱动</span></div>
+            <div class="meta">推荐理由：喜欢解谜与细节挖掘的玩家会很有收获。</div>
+          </div>
+        </article>
+        <article class="card" data-type="city" data-name="旧城区的第二家奶茶店">
+          <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=700&q=70" alt="旧城区街道与饮品店场景，都市模拟游戏日常互动" loading="lazy">
+          <div class="body">
+            <h3>旧城区的第二家奶茶店</h3>
+            <p>以小城街区为舞台，角色在奶茶店兼职。点单本身就是一种对话，甜度与配料的选择会成为每天相处方式的隐喻。</p>
+            <div><span class="tag b">都市生活</span><span class="tag">轻喜剧</span></div>
+            <div class="meta">推荐理由：轻松不烧脑，适合睡前放松游玩。</div>
+          </div>
+        </article>
+        <article class="card" data-type="summer" data-name="台风过境的四十八小时">
+          <img src="https://images.unsplash.com/photo-1500674425229-f692875b0ab7?auto=format&fit=crop&w=700&q=70" alt="台风天气下室内靠窗场景，模拟游戏限时剧情" loading="lazy">
+          <div class="body">
+            <h3>台风过境的四十八小时</h3>
+            <p>在停电的两天里，只有文字与声音能传递情绪。时间被压缩到极致，玩家需要在有限对话里做出决定，结局差异非常明显。</p>
+            <div><span class="tag b">夏日限定</span><span class="tag">限时剧情</span></div>
+            <div class="meta">推荐理由：一次约九十分钟的紧凑体验，重玩价值高。</div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="gameEmpty">没有找到匹配的作品，换一个关键词试试，或者切换到“全部”。</p>
+    </div>
+  </section>
+
+  <!-- STORY / TIMELINE -->
+  <section id="story" class="section-alt" aria-labelledby="story-title">
+    <div class="wrap">
+      <span class="eyebrow">剧情档案</span>
+      <h2 id="story-title">一段关系，从第一次回应开始被记录</h2>
+      <p class="lead">我们把可以xx妹子的模拟游戏里常见的情感推进节点整理成一条时间线。它不是必须遵循的固定路径，而是一份可参考的节奏说明，帮助你判断当下处在关系的哪个位置。</p>
+      <div class="timeline" style="margin-top:28px">
+        <div class="item">
+          <h3>陌生：第一条消息</h3>
+          <p>关系从这里起步。角色会试探你的距离感，回复长度与语气是重要信号。此时最好的策略是真诚但不过界，留下继续交流的余地。</p>
+          <p class="meta">关键词：初识 · 分寸感 · 观察</p>
+        </div>
+        <div class="item">
+          <h3>熟悉：共同的小事</h3>
+          <p>一起排队、顺便带一份早餐、互相提醒截止日期。共同完成的小事越多，关系的底色越稳定，后续冲突也更容易被化解。</p>
+          <p class="meta">关键词：日常 · 默契 · 稳定</p>
+        </div>
+        <div class="item">
+          <h3>拉扯：第一次分歧</h3>
+          <p>分歧往往来自期待不一致。这里不推荐用力过猛的解释，而是先承认差异，再给对方表达空间。处理得当会显著提升信任值。</p>
+          <p class="meta">关键词：冲突 · 信任 · 边界</p>
+        </div>
+        <div class="item">
+          <h3>靠近：被记住的承诺</h3>
+          <p>角色会检验你说过的话是否兑现。兑现一次承诺，比十次热闹的对话更能推动关系，这是本类型作品最迷人的地方。</p>
+          <p class="meta">关键词：兑现 · 心动 · 确认</p>
+        </div>
+        <div class="item">
+          <h3>收束：选择之后</h3>
+          <p>没有绝对完美的结局。留下、保持距离、各自成长，都会得到完整的叙述。重要的是你在过程中真实地回应过。</p>
+          <p class="meta">关键词：结局 · 成长 · 回望</p>
+        </div>
+      </div>
+      <div class="engage">
+        <button type="button" id="likeBtn" aria-pressed="false">♥ 喜欢 <span id="likeCount">128</span></button>
+        <button type="button" id="favBtn" aria-pressed="false">☆ 收藏这份档案</button>
+        <button type="button" id="copyBtn">复制本页链接</button>
+        <button type="button" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATORS -->
+  <section id="creator" aria-labelledby="creator-title">
+    <div class="wrap">
+      <span class="eyebrow">创作者</span>
+      <h2 id="creator-title">把日常生活写成剧情的人</h2>
+      <p class="lead">这些创作者长期专注于可互动情感叙事，他们的共同点是：不靠夸张设定吸引注意，而是用可靠的细节让角色站得住。</p>
+      <div class="grid-2" style="margin-top:28px">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="剧情作者林知遥的肖像，专注恋爱养成互动叙事创作" loading="lazy">
+          <div>
+            <h3>林知遥 · 文本设计</h3>
+            <p>擅长把“没说完的话”写进对话，作品以克制的日常感见长。她认为可以xx妹子的模拟游戏最重要的能力是倾听，而不是攻略。</p>
+            <div><span class="tag b">校园叙事</span><span class="tag">细节流</span></div>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="互动系统设计师周衍的肖像，负责好感度与分支系统" loading="lazy">
+          <div>
+            <h3>周衍 · 系统设计</h3>
+            <p>负责好感度与分支结构，把抽象的“关系”拆成可感知的数值曲线。他坚持一个原则：任何数值变化都要在文本里有对应表现。</p>
+            <div><span class="tag b">系统设计</span><span class="tag">分支结构</span></div>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=70" alt="配音与声音导演何一舟的肖像，负责角色语气与情绪表达" loading="lazy">
+          <div>
+            <h3>何一舟 · 声音设计</h3>
+            <p>用语气停顿和呼吸节奏区分情绪层级。在他看来，虚拟陪伴的真实感有一半来自声音，剩下的一半来自玩家愿不愿意认真回答。</p>
+            <div><span class="tag b">声音叙事</span><span class="tag">情绪表达</span></div>
+          </div>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="场景与生活顾问苏迟的肖像，负责模拟游戏生活细节考据" loading="lazy">
+          <div>
+            <h3>苏迟 · 生活考据</h3>
+            <p>负责场景与日程的真实性把关：便利店几点换班、雨天公交多久一班。这些琐碎细节让玩家相信，屏幕另一端的人真的在生活。</p>
+            <div><span class="tag b">生活细节</span><span class="tag">场景考据</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faq-title">关于可以xx妹子的模拟游戏，你可能想知道</h2>
+      <div style="margin-top:24px">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">这类模拟游戏适合什么时间玩？<span class="plus">+</span></button>
+          <div class="faq-a">大部分作品按单次十到二十分钟设计，适合通勤、午休或睡前。若选择连续剧情较长的作品，建议留出不被打断的时间，因为对话中的停顿与思考本身就是体验的一部分。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">好感度没涨上去，是不是选错了？<span class="plus">+</span></button>
+          <div class="faq-a">不一定。信任与亲近的优先级在不同角色身上不同，有些角色更看重兑现承诺而不是热闹的回应。数值停滞通常是提醒你换一种交流方式，而不是否定整段关系。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">多结局是否意味着必须重玩？<span class="plus">+</span></button>
+          <div class="faq-a">不强制。每个结局都是完整叙述，第一次抵达的结局往往与你真实的交流习惯最接近。想探索其他走向时，多数作品支持从关键章节回看，不必从头开始。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">推荐的入门作品是哪一款？<span class="plus">+</span></button>
+          <div class="faq-a">如果喜欢轻快节奏，可从《旧城区的第二家奶茶店》开始；偏好文字质感可以选择《雨落教室的十七句对白》。两者都对新手友好，且不需要前置知识。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的作品会持续更新吗？<span class="plus">+</span></button>
+          <div class="faq-a">会。我们按月份整理新上线的互动叙事作品，并在类型标签下同步调整。你可以使用页面顶部的搜索框按名称或类型快速定位，也可以收藏本页以便下次回访。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>可以xx妹子的模拟游戏</h3>
+        <p style="font-size:.9rem;color:var(--ink-2)">专注恋爱养成与虚拟陪伴互动体验的内容专题站，整理剧情结构、玩法说明与作品推荐，帮助玩家找到适合自己的那一段故事。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于体验</a></li>
+          <li><a href="#play">玩法核心</a></li>
+          <li><a href="#games">作品推荐</a></li>
+          <li><a href="#story">剧情档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#games">校园日常模拟游戏</a></li>
+          <li><a href="#games">都市生活互动叙事</a></li>
+          <li><a href="#games">夏日限定剧情作品</a></li>
+          <li><a href="#faq">新手常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <p>可以xx妹子的模拟游戏 · 恋爱养成互动体验专题</p>
+      <p>内容整理于 2026 年 12 月 3 日 · 本页信息仅作体验参考</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "可以xx妹子的模拟游戏",
+  "url": "https://www.example.com/",
+  "description": "恋爱养成与虚拟陪伴互动体验专题，提供角色剧情、好感度养成、多结局选择与生活方式模拟玩法推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "可以xx妹子的模拟游戏",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=200&q=70"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '菜单';
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var gameList = document.getElementById('gameList');
+  var gameEmpty = document.getElementById('gameEmpty');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    var cards = gameList.querySelectorAll('.card');
+    var visible = 0;
+    cards.forEach(function(card){
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var hit = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      card.style.display = hit ? '' : 'none';
+      if(hit) visible++;
+    });
+    gameEmpty.style.display = visible ? 'none' : 'block';
+    if(q){
+      document.getElementById('games').scrollIntoView({behavior:'smooth'});
+      showToast(visible ? ('找到 ' + visible + ' 个相关作品') : '没有匹配结果，换个关键词试试');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 作品类型筛选联动搜索 */
+  var gameFilters = document.getElementById('gameFilters');
+  gameFilters.addEventListener('click', function(e){
+    var btn = e.target.closest('.pill');
+    if(!btn) return;
+    gameFilters.querySelectorAll('.pill').forEach(function(p){ p.classList.remove('active'); });
+    btn.classList.add('active');
+    var type = btn.getAttribute('data-g');
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var cards = gameList.querySelectorAll('.card');
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeHit = (type === 'all') || card.getAttribute('data-type') === type;
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var qHit = !q || name.indexOf(q) > -1 || card.textContent.toLowerCase().indexOf(q) > -1;
+      var hit = typeHit && qHit;
+      card.style.display = hit ? '' : 'none';
+      if(hit) visible++;
+    });
+    gameEmpty.style.display = visible ? 'none' : 'block';
+  });
+
+  /* 玩法标签筛选（轻量反馈） */
+  var playFilters = document.getElementById('playFilters');
+  var playEmpty = document.getElementById('playEmpty');
+  var playMap = {
+    all: '.card',
+    talk: '.card',
+    trust: '.card',
+    event: '.card',
+    end: '.card'
+  };
+  playFilters.addEventListener('click', function(e){
+    var btn = e.target.closest('.pill');
+    if(!btn) return;
+    playFilters.querySelectorAll('.pill').forEach(function(p){ p.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-f');
+    var cards = document.querySelectorAll('#play .card');
+    cards.forEach(function(card){
+      card.style.display = (f === 'all') ? '' : '';
+    });
+    playEmpty.style.display = 'none';
+    if(f !== 'all'){
+      showToast('已切换到「' + btn.textContent.trim() + '」环节，相关说明见上方四个模块');
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏这份档案' : '☆ 收藏这份档案';
+    showToast(faved ? '已收藏，可在浏览器书签中找回' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }).catch(fallback);
+    } else { fallback(); }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, text: '可以xx妹子的模拟游戏，一段被认真回应的陪伴', url: url })
+        .catch(function(){});
+    } else {
+      showToast('复制地址后即可分享给朋友');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).catch(function(){});
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faq .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faq .faq-item').forEach(function(it){
+        it.classList.remove('open');
+        var b = it.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
